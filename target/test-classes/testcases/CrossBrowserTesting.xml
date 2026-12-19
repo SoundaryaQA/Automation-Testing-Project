@@ -1,0 +1,31 @@
+<suite name="Regression Suite"
+parallel="tests" thread-count="2">
+<test name="chrome test">
+<parameter name="browser" value="chrome"></parameter>
+<classes>
+
+<class name="testcases.Class_01"></class>
+<class name="testcases.Class_02"></class>
+<class name="testcases.Class_03"></class>
+<class name="testcases.Class_04"></class>
+<class name="testcases.Class_05"></class>
+<class name="testcases.Class_06"></class>
+<class name="testcases.Class_07"></class>
+</classes>
+</test>
+
+<test name="edge test">
+<parameter name="browser" value="edge"></parameter>
+<classes>
+
+<class name="testcases.Class_01"></class>
+<class name="testcases.Class_02"></class>
+<class name="testcases.Class_03"></class>
+<class name="testcases.Class_04"></class>
+<class name="testcases.Class_05"></class>
+<class name="testcases.Class_06"></class>
+<class name="testcases.Class_07"></class>
+
+</classes>
+</test>
+</suite>

@@ -1,0 +1,1609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="44" passed="36" failed="8" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-18T13:19:49 IST" name="Regression Suite" finished-at="2026-12-18T13:23:07 IST" duration-ms="197738">
+    <groups>
+      <group name="regression">
+        <method signature="Class_01.verifyAllUIElements()[pri:0, instance:testcases.Class_01@15bb5034]" name="verifyAllUIElements" class="testcases.Class_01"/>
+        <method signature="Class_02.verifyPlaceholder()[pri:0, instance:testcases.Class_02@710c2b53]" name="verifyPlaceholder" class="testcases.Class_02"/>
+        <method signature="Class_02.verifyTitle()[pri:0, instance:testcases.Class_02@710c2b53]" name="verifyTitle" class="testcases.Class_02"/>
+        <method signature="Class_02.verifyURL()[pri:0, instance:testcases.Class_02@710c2b53]" name="verifyURL" class="testcases.Class_02"/>
+        <method signature="Class_03.verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" name="verifyFactorialResult" class="testcases.Class_03"/>
+        <method signature="Class_04.verifyLinksInAbout()[pri:0, instance:testcases.Class_04@14028087]" name="verifyLinksInAbout" class="testcases.Class_04"/>
+        <method signature="Class_05.verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" name="verifyInvalidInput" class="testcases.Class_05"/>
+        <method signature="Class_06.verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@1caa0244]" name="verifyBoundaryValues" class="testcases.Class_06"/>
+        <method signature="Class_07.verifyTermsAndConditionsLinkBug()[pri:0, instance:testcases.Class_07@7ce026d3]" name="verifyTermsAndConditionsLinkBug" class="testcases.Class_07"/>
+        <method signature="Class_01.verifyAllUIElements()[pri:0, instance:testcases.Class_01@c430e6c]" name="verifyAllUIElements" class="testcases.Class_01"/>
+        <method signature="Class_02.verifyPlaceholder()[pri:0, instance:testcases.Class_02@312aa7c]" name="verifyPlaceholder" class="testcases.Class_02"/>
+        <method signature="Class_02.verifyTitle()[pri:0, instance:testcases.Class_02@312aa7c]" name="verifyTitle" class="testcases.Class_02"/>
+        <method signature="Class_02.verifyURL()[pri:0, instance:testcases.Class_02@312aa7c]" name="verifyURL" class="testcases.Class_02"/>
+        <method signature="Class_03.verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" name="verifyFactorialResult" class="testcases.Class_03"/>
+        <method signature="Class_04.verifyLinksInAbout()[pri:0, instance:testcases.Class_04@72bc6553]" name="verifyLinksInAbout" class="testcases.Class_04"/>
+        <method signature="Class_05.verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" name="verifyInvalidInput" class="testcases.Class_05"/>
+        <method signature="Class_06.verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@70cf32e3]" name="verifyBoundaryValues" class="testcases.Class_06"/>
+        <method signature="Class_07.verifyTermsAndConditionsLinkBug()[pri:0, instance:testcases.Class_07@5a59ca5e]" name="verifyTermsAndConditionsLinkBug" class="testcases.Class_07"/>
+      </group> <!-- regression -->
+    </groups>
+    <test started-at="2026-12-18T13:19:49 IST" name="edge test" finished-at="2026-12-18T13:22:57 IST" duration-ms="188224">
+      <class name="testcases.Class_05">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:21:39 IST" name="launchapp" finished-at="2026-12-18T13:21:48 IST" duration-ms="9186" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:21:48 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:21:49 IST" duration-ms="791" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:21:49 IST" name="closeapp" finished-at="2026-12-18T13:21:49 IST" duration-ms="329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:21:49 IST" name="launchapp" finished-at="2026-12-18T13:21:55 IST" duration-ms="6483" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:21:55 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:21:56 IST" duration-ms="832" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[@#$%]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:21:56 IST" name="closeapp" finished-at="2026-12-18T13:21:57 IST" duration-ms="335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:21:57 IST" name="launchapp" finished-at="2026-12-18T13:22:02 IST" duration-ms="5635" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:22:02 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:22:03 IST" duration-ms="723" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:22:03 IST" name="closeapp" finished-at="2026-12-18T13:22:03 IST" duration-ms="279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:22:03 IST" name="launchapp" finished-at="2026-12-18T13:22:11 IST" duration-ms="7929" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:22:11 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:22:12 IST" duration-ms="633" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10.5]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:22:12 IST" name="closeapp" finished-at="2026-12-18T13:22:12 IST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:22:12 IST" name="launchapp" finished-at="2026-12-18T13:22:17 IST" duration-ms="5115" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:22:17 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:22:18 IST" duration-ms="674" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-5]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//p[text()='Please enter an integer']"}
+  (Session info: MicrosoftEdge=159.0.4402.55)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [251ceff29c6c463f52913beb9c34bc40, findElement {using=xpath, value=//p[text()='Please enter an integer']}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 29140, ms:edgeOptions: {debuggerAddress: localhost:57398}, msedge: {msedgedriverVersion: 159.0.4402.55 (981554cd2b98..., userDataDir: C:\Users\Windows\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57398/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 251ceff29c6c463f52913beb9c34bc40]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[text()='Please enter an integer']"}
+  (Session info: MicrosoftEdge=159.0.4402.55)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [251ceff29c6c463f52913beb9c34bc40, findElement {using=xpath, value=//p[text()='Please enter an integer']}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 159.0.4402.55, fedcm:accounts: true, goog:processID: 29140, ms:edgeOptions: {debuggerAddress: localhost:57398}, msedge: {msedgedriverVersion: 159.0.4402.55 (981554cd2b98..., userDataDir: C:\Users\Windows\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57398/devtoo..., se:cdpVersion: 159.0.4402.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 251ceff29c6c463f52913beb9c34bc40
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy15.getText(Unknown Source)
+at testcases.Class_05.verifyInvalidInput(Class_05.java:73)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@66982506]" started-at="2026-12-18T13:22:18 IST" name="closeapp" finished-at="2026-12-18T13:22:18 IST" duration-ms="520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_05 -->
+      <class name="testcases.Class_04">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_04@72bc6553]" started-at="2026-12-18T13:21:32 IST" name="launchapp" finished-at="2026-12-18T13:21:37 IST" duration-ms="5012" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyLinksInAbout()[pri:0, instance:testcases.Class_04@72bc6553]" started-at="2026-12-18T13:21:37 IST" name="verifyLinksInAbout" description="Click on the About link and verify the total number of link is Greater than 5 and print the link name (Use Webdriver Wait/ Assertion)" finished-at="2026-12-18T13:21:38 IST" duration-ms="1527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLinksInAbout -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_04@72bc6553]" started-at="2026-12-18T13:21:38 IST" name="closeapp" finished-at="2026-12-18T13:21:39 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_04 -->
+      <class name="testcases.Class_07">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_07@5a59ca5e]" started-at="2026-12-18T13:22:50 IST" name="launchapp" finished-at="2026-12-18T13:22:55 IST" duration-ms="5323" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyTermsAndConditionsLinkBug()[pri:0, instance:testcases.Class_07@5a59ca5e]" started-at="2026-12-18T13:22:55 IST" name="verifyTermsAndConditionsLinkBug" description="Add one scenario to automate one of the detected bug" finished-at="2026-12-18T13:22:57 IST" duration-ms="1791" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Terms and Conditions Link Redirects to Privacy Page Instead of Terms and Conditions Page expected [https://qainterview.pythonanywhere.com/terms] but found [https://qainterview.pythonanywhere.com/privacy]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Terms and Conditions Link Redirects to Privacy Page Instead of Terms and Conditions Page expected [https://qainterview.pythonanywhere.com/terms] but found [https://qainterview.pythonanywhere.com/privacy]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at testcases.Class_07.verifyTermsAndConditionsLinkBug(Class_07.java:47)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTermsAndConditionsLinkBug -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_07@5a59ca5e]" started-at="2026-12-18T13:22:57 IST" name="closeapp" finished-at="2026-12-18T13:22:57 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_07 -->
+      <class name="testcases.Class_06">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:18 IST" name="launchapp" finished-at="2026-12-18T13:22:23 IST" duration-ms="4259" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:23 IST" name="verifyBoundaryValues" description="Verify application behavior for minimum, maximum, and large inputs" data-provider="boundaryvaluedata" finished-at="2026-12-18T13:22:25 IST" duration-ms="2581" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBoundaryValues -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:25 IST" name="closeapp" finished-at="2026-12-18T13:22:26 IST" duration-ms="394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:26 IST" name="launchapp" finished-at="2026-12-18T13:22:31 IST" duration-ms="5099" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:31 IST" name="verifyBoundaryValues" description="Verify application behavior for minimum, maximum, and large inputs" data-provider="boundaryvaluedata" finished-at="2026-12-18T13:22:33 IST" duration-ms="2565" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBoundaryValues -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:33 IST" name="closeapp" finished-at="2026-12-18T13:22:34 IST" duration-ms="345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:34 IST" name="launchapp" finished-at="2026-12-18T13:22:39 IST" duration-ms="5693" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:39 IST" name="verifyBoundaryValues" description="Verify application behavior for minimum, maximum, and large inputs" data-provider="boundaryvaluedata" finished-at="2026-12-18T13:22:42 IST" duration-ms="2611" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9999]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Infinity]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Incorrect response received for boundary value:9999 expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Incorrect response received for boundary value:9999 expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at testcases.Class_06.verifyBoundaryValues(Class_06.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBoundaryValues -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:42 IST" name="closeapp" finished-at="2026-12-18T13:22:42 IST" duration-ms="295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:42 IST" name="launchapp" finished-at="2026-12-18T13:22:47 IST" duration-ms="4709" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:47 IST" name="verifyBoundaryValues" description="Verify application behavior for minimum, maximum, and large inputs" data-provider="boundaryvaluedata" finished-at="2026-12-18T13:22:50 IST" duration-ms="2506" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1000]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Infinity]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Incorrect response received for boundary value:1000 expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Incorrect response received for boundary value:1000 expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at testcases.Class_06.verifyBoundaryValues(Class_06.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBoundaryValues -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_06@70cf32e3]" started-at="2026-12-18T13:22:50 IST" name="closeapp" finished-at="2026-12-18T13:22:50 IST" duration-ms="382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_06 -->
+      <class name="testcases.Class_01">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_01@c430e6c]" started-at="2026-12-18T13:19:49 IST" name="launchapp" finished-at="2026-12-18T13:19:57 IST" duration-ms="7599" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyAllUIElements()[pri:0, instance:testcases.Class_01@c430e6c]" started-at="2026-12-18T13:19:57 IST" name="verifyAllUIElements" description="Validation All the necessary UI Elements are Present and Clickable (Textbox, Calculate Button, About, Terms and Condition and Privacy Link)" finished-at="2026-12-18T13:19:57 IST" duration-ms="648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllUIElements -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_01@c430e6c]" started-at="2026-12-18T13:19:57 IST" name="closeapp" finished-at="2026-12-18T13:19:58 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_01 -->
+      <class name="testcases.Class_03">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:17 IST" name="launchapp" finished-at="2026-12-18T13:20:25 IST" duration-ms="7948" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:25 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:20:27 IST" duration-ms="2654" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[24]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:27 IST" name="closeapp" finished-at="2026-12-18T13:20:28 IST" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:28 IST" name="launchapp" finished-at="2026-12-18T13:20:43 IST" duration-ms="15498" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:43 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:20:46 IST" duration-ms="2725" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[120]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:46 IST" name="closeapp" finished-at="2026-12-18T13:20:47 IST" duration-ms="438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:47 IST" name="launchapp" finished-at="2026-12-18T13:20:52 IST" duration-ms="4931" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:52 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:20:54 IST" duration-ms="2655" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[720]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:54 IST" name="closeapp" finished-at="2026-12-18T13:20:54 IST" duration-ms="341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:20:54 IST" name="launchapp" finished-at="2026-12-18T13:21:03 IST" duration-ms="8876" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:03 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:21:06 IST" duration-ms="2614" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[7]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[5040]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:06 IST" name="closeapp" finished-at="2026-12-18T13:21:06 IST" duration-ms="378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:06 IST" name="launchapp" finished-at="2026-12-18T13:21:11 IST" duration-ms="5060" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:11 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:21:14 IST" duration-ms="2666" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[8]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[40320]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:14 IST" name="closeapp" finished-at="2026-12-18T13:21:15 IST" duration-ms="429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:15 IST" name="launchapp" finished-at="2026-12-18T13:21:21 IST" duration-ms="6562" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:21 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:21:24 IST" duration-ms="2562" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[362880]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:24 IST" name="closeapp" finished-at="2026-12-18T13:21:24 IST" duration-ms="427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:24 IST" name="launchapp" finished-at="2026-12-18T13:21:29 IST" duration-ms="4946" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:29 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:21:31 IST" duration-ms="2416" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3628800]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@536f2a7e]" started-at="2026-12-18T13:21:31 IST" name="closeapp" finished-at="2026-12-18T13:21:32 IST" duration-ms="348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_03 -->
+      <class name="testcases.Class_02">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_02@312aa7c]" started-at="2026-12-18T13:19:58 IST" name="launchapp" finished-at="2026-12-18T13:20:04 IST" duration-ms="5983" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyPlaceholder()[pri:0, instance:testcases.Class_02@312aa7c]" started-at="2026-12-18T13:20:04 IST" name="verifyPlaceholder" description="Verify the Placeholder in Textbox is = &#039;Enter an integer&#039;" finished-at="2026-12-18T13:20:04 IST" duration-ms="95" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPlaceholder -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_02@312aa7c]" started-at="2026-12-18T13:20:04 IST" name="closeapp" finished-at="2026-12-18T13:20:04 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_02@312aa7c]" started-at="2026-12-18T13:20:04 IST" name="launchapp" finished-at="2026-12-18T13:20:10 IST" duration-ms="6252" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyTitle()[pri:0, instance:testcases.Class_02@312aa7c]" started-at="2026-12-18T13:20:10 IST" name="verifyTitle" description="Verify the Title of the page contains = &#039;Factorial&#039;" finished-at="2026-12-18T13:20:10 IST" duration-ms="40" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTitle -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_02@312aa7c]" started-at="2026-12-18T13:20:10 IST" name="closeapp" finished-at="2026-12-18T13:20:11 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_02@312aa7c]" started-at="2026-12-18T13:20:11 IST" name="launchapp" finished-at="2026-12-18T13:20:16 IST" duration-ms="5728" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyURL()[pri:0, instance:testcases.Class_02@312aa7c]" started-at="2026-12-18T13:20:17 IST" name="verifyURL" description="Verify the URL contains = &#039;https&#039;" finished-at="2026-12-18T13:20:17 IST" duration-ms="91" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyURL -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_02@312aa7c]" started-at="2026-12-18T13:20:17 IST" name="closeapp" finished-at="2026-12-18T13:20:17 IST" duration-ms="282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_02 -->
+    </test> <!-- edge test -->
+    <test started-at="2026-12-18T13:19:49 IST" name="chrome test" finished-at="2026-12-18T13:23:07 IST" duration-ms="197738">
+      <class name="testcases.Class_05">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:21:50 IST" name="launchapp" finished-at="2026-12-18T13:21:57 IST" duration-ms="6376" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:21:57 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:21:57 IST" duration-ms="620" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:21:57 IST" name="closeapp" finished-at="2026-12-18T13:21:58 IST" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:21:58 IST" name="launchapp" finished-at="2026-12-18T13:22:05 IST" duration-ms="7313" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:05 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:22:06 IST" duration-ms="755" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[@#$%]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:06 IST" name="closeapp" finished-at="2026-12-18T13:22:06 IST" duration-ms="268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:06 IST" name="launchapp" finished-at="2026-12-18T13:22:13 IST" duration-ms="7578" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:13 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:22:14 IST" duration-ms="757" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:14 IST" name="closeapp" finished-at="2026-12-18T13:22:14 IST" duration-ms="261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:14 IST" name="launchapp" finished-at="2026-12-18T13:22:19 IST" duration-ms="4882" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:19 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:22:20 IST" duration-ms="801" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10.5]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:20 IST" name="closeapp" finished-at="2026-12-18T13:22:20 IST" duration-ms="245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:20 IST" name="launchapp" finished-at="2026-12-18T13:22:27 IST" duration-ms="6915" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyInvalidInput(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:27 IST" name="verifyInvalidInput" description="Negative Testing-Create automated tests for invalid inputs:" data-provider="factorialinvaliddata" finished-at="2026-12-18T13:22:28 IST" duration-ms="617" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-5]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Please enter an integer]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//p[text()='Please enter an integer']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [492bebf1f22ca969a4ae5deedd86a7ee, findElement {using=xpath, value=//p[text()='Please enter an integer']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Windows\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52717}, goog:processID: 30876, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52717/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 492bebf1f22ca969a4ae5deedd86a7ee]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[text()='Please enter an integer']"}
+  (Session info: chrome=159.0.8154.59)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [492bebf1f22ca969a4ae5deedd86a7ee, findElement {using=xpath, value=//p[text()='Please enter an integer']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\Windows\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52717}, goog:processID: 30876, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52717/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 492bebf1f22ca969a4ae5deedd86a7ee
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy15.getText(Unknown Source)
+at testcases.Class_05.verifyInvalidInput(Class_05.java:73)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidInput -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_05@cecf639]" started-at="2026-12-18T13:22:28 IST" name="closeapp" finished-at="2026-12-18T13:22:28 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_05 -->
+      <class name="testcases.Class_04">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_04@14028087]" started-at="2026-12-18T13:21:39 IST" name="launchapp" finished-at="2026-12-18T13:21:48 IST" duration-ms="8424" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyLinksInAbout()[pri:0, instance:testcases.Class_04@14028087]" started-at="2026-12-18T13:21:48 IST" name="verifyLinksInAbout" description="Click on the About link and verify the total number of link is Greater than 5 and print the link name (Use Webdriver Wait/ Assertion)" finished-at="2026-12-18T13:21:50 IST" duration-ms="2477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLinksInAbout -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_04@14028087]" started-at="2026-12-18T13:21:50 IST" name="closeapp" finished-at="2026-12-18T13:21:50 IST" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_04 -->
+      <class name="testcases.Class_07">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_07@7ce026d3]" started-at="2026-12-18T13:23:00 IST" name="launchapp" finished-at="2026-12-18T13:23:05 IST" duration-ms="5020" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyTermsAndConditionsLinkBug()[pri:0, instance:testcases.Class_07@7ce026d3]" started-at="2026-12-18T13:23:05 IST" name="verifyTermsAndConditionsLinkBug" description="Add one scenario to automate one of the detected bug" finished-at="2026-12-18T13:23:07 IST" duration-ms="1564" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Terms and Conditions Link Redirects to Privacy Page Instead of Terms and Conditions Page expected [https://qainterview.pythonanywhere.com/terms] but found [https://qainterview.pythonanywhere.com/privacy]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Terms and Conditions Link Redirects to Privacy Page Instead of Terms and Conditions Page expected [https://qainterview.pythonanywhere.com/terms] but found [https://qainterview.pythonanywhere.com/privacy]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at testcases.Class_07.verifyTermsAndConditionsLinkBug(Class_07.java:47)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTermsAndConditionsLinkBug -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_07@7ce026d3]" started-at="2026-12-18T13:23:07 IST" name="closeapp" finished-at="2026-12-18T13:23:07 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_07 -->
+      <class name="testcases.Class_06">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:28 IST" name="launchapp" finished-at="2026-12-18T13:22:34 IST" duration-ms="5712" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:34 IST" name="verifyBoundaryValues" description="Verify application behavior for minimum, maximum, and large inputs" data-provider="boundaryvaluedata" finished-at="2026-12-18T13:22:36 IST" duration-ms="2494" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBoundaryValues -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:36 IST" name="closeapp" finished-at="2026-12-18T13:22:37 IST" duration-ms="276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:37 IST" name="launchapp" finished-at="2026-12-18T13:22:41 IST" duration-ms="4756" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:41 IST" name="verifyBoundaryValues" description="Verify application behavior for minimum, maximum, and large inputs" data-provider="boundaryvaluedata" finished-at="2026-12-18T13:22:44 IST" duration-ms="2613" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBoundaryValues -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:44 IST" name="closeapp" finished-at="2026-12-18T13:22:44 IST" duration-ms="327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:44 IST" name="launchapp" finished-at="2026-12-18T13:22:50 IST" duration-ms="5135" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:50 IST" name="verifyBoundaryValues" description="Verify application behavior for minimum, maximum, and large inputs" data-provider="boundaryvaluedata" finished-at="2026-12-18T13:22:52 IST" duration-ms="2649" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9999]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Infinity]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Incorrect response received for boundary value:9999 expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Incorrect response received for boundary value:9999 expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at testcases.Class_06.verifyBoundaryValues(Class_06.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBoundaryValues -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:52 IST" name="closeapp" finished-at="2026-12-18T13:22:53 IST" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:53 IST" name="launchapp" finished-at="2026-12-18T13:22:57 IST" duration-ms="4584" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyBoundaryValues(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:22:57 IST" name="verifyBoundaryValues" description="Verify application behavior for minimum, maximum, and large inputs" data-provider="boundaryvaluedata" finished-at="2026-12-18T13:23:00 IST" duration-ms="2577" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1000]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Infinity]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Incorrect response received for boundary value:1000 expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Incorrect response received for boundary value:1000 expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at testcases.Class_06.verifyBoundaryValues(Class_06.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBoundaryValues -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_06@1caa0244]" started-at="2026-12-18T13:23:00 IST" name="closeapp" finished-at="2026-12-18T13:23:00 IST" duration-ms="349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_06 -->
+      <class name="testcases.Class_01">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_01@15bb5034]" started-at="2026-12-18T13:19:49 IST" name="launchapp" finished-at="2026-12-18T13:19:56 IST" duration-ms="7103" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyAllUIElements()[pri:0, instance:testcases.Class_01@15bb5034]" started-at="2026-12-18T13:19:56 IST" name="verifyAllUIElements" description="Validation All the necessary UI Elements are Present and Clickable (Textbox, Calculate Button, About, Terms and Condition and Privacy Link)" finished-at="2026-12-18T13:19:57 IST" duration-ms="792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllUIElements -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_01@15bb5034]" started-at="2026-12-18T13:19:57 IST" name="closeapp" finished-at="2026-12-18T13:19:57 IST" duration-ms="385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_01 -->
+      <class name="testcases.Class_03">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:20:17 IST" name="launchapp" finished-at="2026-12-18T13:20:25 IST" duration-ms="8465" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:20:25 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:20:28 IST" duration-ms="2532" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[24]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:20:28 IST" name="closeapp" finished-at="2026-12-18T13:20:28 IST" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:20:28 IST" name="launchapp" finished-at="2026-12-18T13:20:44 IST" duration-ms="15585" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:20:44 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:20:46 IST" duration-ms="2552" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[120]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:20:46 IST" name="closeapp" finished-at="2026-12-18T13:20:46 IST" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:20:46 IST" name="launchapp" finished-at="2026-12-18T13:20:59 IST" duration-ms="12099" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:20:59 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:21:01 IST" duration-ms="2620" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[720]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:01 IST" name="closeapp" finished-at="2026-12-18T13:21:01 IST" duration-ms="290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:01 IST" name="launchapp" finished-at="2026-12-18T13:21:09 IST" duration-ms="7833" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:09 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:21:12 IST" duration-ms="2546" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[7]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[5040]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:12 IST" name="closeapp" finished-at="2026-12-18T13:21:12 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:12 IST" name="launchapp" finished-at="2026-12-18T13:21:18 IST" duration-ms="6185" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:18 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:21:21 IST" duration-ms="2468" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[8]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[40320]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:21 IST" name="closeapp" finished-at="2026-12-18T13:21:21 IST" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:21 IST" name="launchapp" finished-at="2026-12-18T13:21:28 IST" duration-ms="7137" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:28 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:21:31 IST" duration-ms="2632" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[362880]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:31 IST" name="closeapp" finished-at="2026-12-18T13:21:31 IST" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:31 IST" name="launchapp" finished-at="2026-12-18T13:21:36 IST" duration-ms="5051" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyFactorialResult(java.lang.String,java.lang.String)[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:36 IST" name="verifyFactorialResult" description="Data Driven testing (4 to 10) find out the factorial and verify the result" data-provider="factorialdata" finished-at="2026-12-18T13:21:39 IST" duration-ms="2683" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3628800]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFactorialResult -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_03@5386659f]" started-at="2026-12-18T13:21:39 IST" name="closeapp" finished-at="2026-12-18T13:21:39 IST" duration-ms="348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_03 -->
+      <class name="testcases.Class_02">
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_02@710c2b53]" started-at="2026-12-18T13:19:57 IST" name="launchapp" finished-at="2026-12-18T13:20:04 IST" duration-ms="6177" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyPlaceholder()[pri:0, instance:testcases.Class_02@710c2b53]" started-at="2026-12-18T13:20:04 IST" name="verifyPlaceholder" description="Verify the Placeholder in Textbox is = &#039;Enter an integer&#039;" finished-at="2026-12-18T13:20:04 IST" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPlaceholder -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_02@710c2b53]" started-at="2026-12-18T13:20:04 IST" name="closeapp" finished-at="2026-12-18T13:20:04 IST" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_02@710c2b53]" started-at="2026-12-18T13:20:04 IST" name="launchapp" finished-at="2026-12-18T13:20:10 IST" duration-ms="6102" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyTitle()[pri:0, instance:testcases.Class_02@710c2b53]" started-at="2026-12-18T13:20:10 IST" name="verifyTitle" description="Verify the Title of the page contains = &#039;Factorial&#039;" finished-at="2026-12-18T13:20:10 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTitle -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_02@710c2b53]" started-at="2026-12-18T13:20:10 IST" name="closeapp" finished-at="2026-12-18T13:20:11 IST" duration-ms="362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+        <test-method is-config="true" signature="launchapp(java.lang.String)[pri:0, instance:testcases.Class_02@710c2b53]" started-at="2026-12-18T13:20:11 IST" name="launchapp" finished-at="2026-12-18T13:20:16 IST" duration-ms="5838" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapp -->
+        <test-method signature="verifyURL()[pri:0, instance:testcases.Class_02@710c2b53]" started-at="2026-12-18T13:20:16 IST" name="verifyURL" description="Verify the URL contains = &#039;https&#039;" finished-at="2026-12-18T13:20:16 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyURL -->
+        <test-method is-config="true" signature="closeapp()[pri:0, instance:testcases.Class_02@710c2b53]" started-at="2026-12-18T13:20:16 IST" name="closeapp" finished-at="2026-12-18T13:20:17 IST" duration-ms="318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeapp -->
+      </class> <!-- testcases.Class_02 -->
+    </test> <!-- chrome test -->
+  </suite> <!-- Regression Suite -->
+</testng-results>

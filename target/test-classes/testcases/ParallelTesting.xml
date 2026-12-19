@@ -1,0 +1,16 @@
+<suite name="Regression Suite"
+parallel="classes" thread-count="4">
+<test name="Parallel Test">
+<classes>
+
+<class name="testcases.Class_01"></class>
+<class name="testcases.Class_02"></class>
+<class name="testcases.Class_03"></class>
+<class name="testcases.Class_04"></class>
+<class name="testcases.Class_05"></class>
+<class name="testcases.Class_06"></class>
+<class name="testcases.Class_07"></class>
+</classes>
+</test>
+
+</suite>
